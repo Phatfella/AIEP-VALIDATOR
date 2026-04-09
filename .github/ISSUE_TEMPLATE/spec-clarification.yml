@@ -1,0 +1,26 @@
+﻿name: Specification Clarification
+description: Request a clarification or proposed amendment to the specification
+title: "[Spec] "
+labels: ["spec-question"]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Section Reference
+      placeholder: "e.g. module-spec.md §3.2"
+    validations:
+      required: false
+  - type: textarea
+    id: question
+    attributes:
+      label: Clarification Requested
+      description: What is unclear or requires further definition?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed Amendment
+      description: Optional — describe a concrete change to the spec text.
+    validations:
+      required: false
