@@ -7,7 +7,7 @@ owner: neil@phatfella.com
 
 [![CI](https://github.com/Phatfella/AIEP-VALIDATOR/actions/workflows/ci.yml/badge.svg)](https://github.com/Phatfella/AIEP-VALIDATOR/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Proprietary-red)](LICENSE)
-[![Release](https://img.shields.io/github/v/tag/Phatfella/AIEP-VALIDATOR?label=release)](https://github.com/Phatfella/AIEP-VALIDATOR/releases)
+[![Release](https://img.shields.io/badge/release-v0.1.0-blue)](https://github.com/Phatfella/AIEP-VALIDATOR/releases)
 
 # Validator Module
 
