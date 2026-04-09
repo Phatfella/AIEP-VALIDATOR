@@ -1,0 +1,33 @@
+{
+  "schema_id": "aiep.mirror.v1",
+  "schema_version": "2.0.0",
+  "lockfile_version": "1.0.0",
+  "capability_hash": "0e95c39a434b16e22ddcb87b68fb93cbb4bde575269a20ab186d935e2a53c81e",
+  "policy_hash": "0c519b40c065a3e606c6ce7f7af055b7478aacf2bc1fba1c57dff3d0b93fd27d",
+  "content_hash": "f470b4ef1b6ded331909b7aa2186fabac007736461e14c47a22cf7965eaf39ea",
+  "page_id": "f470b4ef1b6ded331909b7aa2186fabac007736461e14c47a22cf7965eaf39ea",
+  "generated_at": "2026-04-09T20:03:19Z",
+  "source_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/module-spec.md",
+  "visibility": "PUBLIC",
+  "data": {
+    "url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/module-spec.md",
+    "canonical_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/module-spec.md",
+    "title": "Validator Module — Formal Specification",
+    "lang": "en",
+    "canonical_text": "# Validator Module — Formal Specification\n\n## Version\n\n`1.0.0` (pre-stable)\n\n## Purpose\n\nProtocol compliance validation — verifies all AIEP protocol rules are satisfied\n\n## Normative Requirements\n\nThe following requirements are normative (MUST):\n\n1. All operations MUST produce signed audit entries (Principle 2)\n2. All operations MUST be deterministically replayable (Principle 1)\n3. Hardware kill-switch signal MUST suspend all operations within one processing cycle (Principle 3)\n4. Input validation MUST reject any input with empty or unresolvable evidence_refs\n5. All outputs MUST carry an Ed25519 signature verifiable against the published AIEP signing key\n6. Dissent signals MUST be registered when confidence falls below threshold (Principle 4)\n\n## Informative Requirements\n\nThe following are informative (SHOULD):\n\n1. Operations SHOULD complete within 100ms for primary embedded deployment\n2. Audit entries SHOULD include hardware attestation where hardware governance chip is present\n3. Replay seeds SHOULD be stored separately from audit entries for independent verification\n\n## Compliance Gate\n\nA validator implementation is compliant when:\n\n- [ ] All normative requirements 1-6 satisfied\n- [ ] All test vectors in `test-vectors.md` pass\n- [ ] Audit chain verification passes for 100% of test operations\n- [ ] Replay determinism test passes for all test vectors\n- [ ] No external network calls during processing\n\n## Patent Coverage\n\nP01R\n\n## Classification Note\n\n`private-restricted` — This specification contains implementation details covered by trade secret protection (Piea runtime). The API contracts (`api-contracts.md`) may be promoted to `public-approved` for external integrators. This file must remain `private-restricted`.\n",
+    "headings": [
+      "Validator Module — Formal Specification",
+      "Version",
+      "Purpose",
+      "Normative Requirements",
+      "Informative Requirements",
+      "Compliance Gate",
+      "Patent Coverage",
+      "Classification Note"
+    ],
+    "links": [],
+    "images": [],
+    "meta": {},
+    "structured_data": []
+  }
+}

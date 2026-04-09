@@ -1,0 +1,32 @@
+{
+  "schema_id": "aiep.mirror.v1",
+  "schema_version": "2.0.0",
+  "lockfile_version": "1.0.0",
+  "capability_hash": "0e95c39a434b16e22ddcb87b68fb93cbb4bde575269a20ab186d935e2a53c81e",
+  "policy_hash": "0c519b40c065a3e606c6ce7f7af055b7478aacf2bc1fba1c57dff3d0b93fd27d",
+  "content_hash": "2160eeb06564c503618c335666753feef1ac863e951ec9b09f7a3a27b29768a8",
+  "page_id": "2160eeb06564c503618c335666753feef1ac863e951ec9b09f7a3a27b29768a8",
+  "generated_at": "2026-04-09T20:03:19Z",
+  "source_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/api-contracts.md",
+  "visibility": "PUBLIC",
+  "data": {
+    "url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/api-contracts.md",
+    "canonical_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/api-contracts.md",
+    "title": "Validator Module — API Contracts",
+    "lang": "en",
+    "canonical_text": "# Validator Module — API Contracts\n\n## Operation: `validator.process`\n\n### Request\n\n```typescript\ninterface ValidatorRequest {\n  context_id: string;          // Unique ID for this reasoning context\n  instruction_hash: string;    // SHA-256 of the instruction being evaluated\n  evidence_refs: string[];     // Array of evidence chain reference IDs (min 1)\n  classification: 'private-restricted' | 'private-internal' | 'public-approved';\n}\n```\n\n### Response\n\n```typescript\ninterface ValidatorResponse {\n  record_id: string;           // Unique record ID (UUID v4)\n  context_id: string;          // Echo of request context_id\n  result: ValidatorResult;           // Module-specific result (see data-models.md)\n  signature: string;           // Ed25519 signature of result\n  signed_by: string;           // Key ID used to sign\n  audit_ref: string;           // Reference to audit trail entry\n  computed_at: string;         // ISO 8601 timestamp\n}\n```\n\n## Error Codes\n\n| Code | Meaning |\n|------|---------|\n| `VALIDATOR_001` | Empty or invalid evidence_refs |\n| `VALIDATOR_002` | Instruction hash mismatch |\n| `VALIDATOR_003` | Hardware kill-switch active — processing suspended |\n| `VALIDATOR_004` | Signing key unavailable |\n| `VALIDATOR_005` | Context ID already processed (idempotency guard) |\n\n## Versioning\n\nThis contract is at `v1.0.0`. Breaking changes require a MAJOR bump and a migration entry in `04_schemas/migrations/`.\n\n## Patent Reference\n\nP01R\n",
+    "headings": [
+      "Validator Module — API Contracts",
+      "Operation: `validator.process`",
+      "Request",
+      "Response",
+      "Error Codes",
+      "Versioning",
+      "Patent Reference"
+    ],
+    "links": [],
+    "images": [],
+    "meta": {},
+    "structured_data": []
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_id": "aiep.mirror.v1",
+  "schema_version": "2.0.0",
+  "lockfile_version": "1.0.0",
+  "capability_hash": "0e95c39a434b16e22ddcb87b68fb93cbb4bde575269a20ab186d935e2a53c81e",
+  "policy_hash": "0c519b40c065a3e606c6ce7f7af055b7478aacf2bc1fba1c57dff3d0b93fd27d",
+  "content_hash": "356a38ef873f747a6f162ea09b06cad96203a04d88cf71f05561c823fe0b4590",
+  "page_id": "356a38ef873f747a6f162ea09b06cad96203a04d88cf71f05561c823fe0b4590",
+  "generated_at": "2026-04-09T20:03:19Z",
+  "source_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/architecture.md",
+  "visibility": "PUBLIC",
+  "data": {
+    "url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/architecture.md",
+    "canonical_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/architecture.md",
+    "title": "Validator Module — Architecture",
+    "lang": "en",
+    "canonical_text": "# Validator Module — Architecture\n\n## Overview\n\nThe validator module is a stateless computation layer. It accepts a reasoning context and produces outputs with full audit trail entries. It has no persistent state; it writes to the shared audit trail.\n\n## Components\n\n```\n+--------------------------------------------------+\n|            Validator Module              |\n|                                                  |\n|  +--------------+   +------------------------+  |\n|  | Input        |   | Core Engine            |  |\n|  | Validator    |-->| (P01R...) |  |\n|  +--------------+   +----------+-------------+  |\n|                                |                 |\n|  +-----------------------------v-------------+  |\n|  |         Output Builder                    |  |\n|  |  result / confidence / record_id          |  |\n|  +-----------------------------+-------------+  |\n|                                |                 |\n|  +-----------------------------v-------------+  |\n|  |         Audit Emit                        |  |\n|  |  Signs output -> audit trail write        |  |\n|  +-------------------------------------------+  |\n+--------------------------------------------------+\n```\n\n## Inputs\n\n- Context object (see `data-models.md`)\n- Evidence refs (required, minimum 1)\n- Optional: dissent signals, calibration baseline\n\n## Outputs\n\n- Module-specific result record\n- Signed audit entry — written to shared audit trail\n\n## Dependencies\n\n- Shared: `evidence-chain`, `signing-primitives`, `audit-emit`\n- Patent interface: P01R\n\n## Design Constraints\n\n1. Must be deterministic given same inputs (Canonical Principle 1)\n2. Must produce a signed evidence entry for every operation (Canonical Principle 2)\n3. Hardware kill-switch bypasses this module instantaneously (Canonical Principle 3)\n",
+    "headings": [
+      "Validator Module — Architecture",
+      "Overview",
+      "Components",
+      "Inputs",
+      "Outputs",
+      "Dependencies",
+      "Design Constraints"
+    ],
+    "links": [],
+    "images": [],
+    "meta": {},
+    "structured_data": []
+  }
+}

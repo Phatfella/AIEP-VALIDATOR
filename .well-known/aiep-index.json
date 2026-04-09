@@ -1,0 +1,45 @@
+{
+  "aiep_version": "2.0.0",
+  "lockfile_version": "1.0.0",
+  "site": "https://github.com/Phatfella/AIEP-VALIDATOR",
+  "generated_at": "2026-04-09T20:03:19Z",
+  "index_root_hash": "28162c3470c3288c693cb6ceb85223cb6d748834af57075bca42ace0ece9daff",
+  "entries": [
+    {
+      "aiep_version": "2.0.0",
+      "lockfile_version": "1.0.0",
+      "source_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/README.md",
+      "title": "Validator Module",
+      "content_hash": "sha256:6216a2a045dca5b4003f77b970409b4b5b9f1624cb5825ad6c9396616c8f001b",
+      "last_modified": "2026-04-09T21:00:26+01:00",
+      "index_hash": "a15f8ee76e71f894a99d2da5b4aae8c4a9ab36362b64eaa0855f459b23651203"
+    },
+    {
+      "aiep_version": "2.0.0",
+      "lockfile_version": "1.0.0",
+      "source_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/api-contracts.md",
+      "title": "Validator Module — API Contracts",
+      "content_hash": "sha256:2160eeb06564c503618c335666753feef1ac863e951ec9b09f7a3a27b29768a8",
+      "last_modified": "2026-04-09T18:44:10+01:00",
+      "index_hash": "3071ffe57d2b08807bedb29efbe6f383c3456c8a164b6f422b2e679073179586"
+    },
+    {
+      "aiep_version": "2.0.0",
+      "lockfile_version": "1.0.0",
+      "source_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/architecture.md",
+      "title": "Validator Module — Architecture",
+      "content_hash": "sha256:356a38ef873f747a6f162ea09b06cad96203a04d88cf71f05561c823fe0b4590",
+      "last_modified": "2026-04-09T18:44:10+01:00",
+      "index_hash": "c372041ff2d64e41bbb801c222b143685f47674c481821a3c59fa5c329b0c408"
+    },
+    {
+      "aiep_version": "2.0.0",
+      "lockfile_version": "1.0.0",
+      "source_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/module-spec.md",
+      "title": "Validator Module — Formal Specification",
+      "content_hash": "sha256:f470b4ef1b6ded331909b7aa2186fabac007736461e14c47a22cf7965eaf39ea",
+      "last_modified": "2026-04-09T18:44:10+01:00",
+      "index_hash": "5cf129a3a7e31f5a1a4e1149a996edeecbd782d51b43dc46135478d16e3c29e2"
+    }
+  ]
+}

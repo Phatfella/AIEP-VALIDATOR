@@ -1,0 +1,29 @@
+{
+  "schema_id": "aiep.mirror.v1",
+  "schema_version": "2.0.0",
+  "lockfile_version": "1.0.0",
+  "capability_hash": "0e95c39a434b16e22ddcb87b68fb93cbb4bde575269a20ab186d935e2a53c81e",
+  "policy_hash": "0c519b40c065a3e606c6ce7f7af055b7478aacf2bc1fba1c57dff3d0b93fd27d",
+  "content_hash": "6216a2a045dca5b4003f77b970409b4b5b9f1624cb5825ad6c9396616c8f001b",
+  "page_id": "6216a2a045dca5b4003f77b970409b4b5b9f1624cb5825ad6c9396616c8f001b",
+  "generated_at": "2026-04-09T20:03:19Z",
+  "source_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/README.md",
+  "visibility": "PUBLIC",
+  "data": {
+    "url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/README.md",
+    "canonical_url": "https://github.com/Phatfella/AIEP-VALIDATOR/blob/main/README.md",
+    "title": "Validator Module",
+    "lang": "en",
+    "canonical_text": "[![CI](https://github.com/Phatfella/AIEP-VALIDATOR/actions/workflows/ci.yml/badge.svg)](https://github.com/Phatfella/AIEP-VALIDATOR/actions/workflows/ci.yml)\n[![License](https://img.shields.io/badge/license-Proprietary-red)](LICENSE)\n[![Release](https://img.shields.io/github/v/tag/Phatfella/AIEP-VALIDATOR?label=release)](https://github.com/Phatfella/AIEP-VALIDATOR/releases)\n\n# Validator Module\n\nThe validator module provides: Protocol compliance validation — verifies all AIEP protocol rules are satisfied\n\n## Key Files\n\n| File | Purpose |\n|------|---------|\n| `architecture.md` | Module design and component breakdown |\n| `api-contracts.md` | Input/output contract definitions |\n| `data-models.md` | Core data structures |\n| `state-machines.md` | Forecast lifecycle states |\n| `event-contracts.md` | Events emitted and consumed |\n| `module-spec.md` | Formal specification |\n| `test-vectors.md` | Test cases and expected outputs |\n\n## Patent References\n\nP01R\n\n## Status\n\n`pre-stable` — v0.x series, breaking changes expected\n",
+    "headings": [
+      "Validator Module",
+      "Key Files",
+      "Patent References",
+      "Status"
+    ],
+    "links": [],
+    "images": [],
+    "meta": {},
+    "structured_data": []
+  }
+}

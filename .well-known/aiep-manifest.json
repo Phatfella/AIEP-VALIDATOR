@@ -1,0 +1,12 @@
+{
+  "aiep_version": "2.0.0",
+  "schema_version": "2.0.0",
+  "lockfile_version": "1.0.0",
+  "capability_hash": "0e95c39a434b16e22ddcb87b68fb93cbb4bde575269a20ab186d935e2a53c81e",
+  "policy_hash": "0c519b40c065a3e606c6ce7f7af055b7478aacf2bc1fba1c57dff3d0b93fd27d",
+  "site": "https://github.com/Phatfella/AIEP-VALIDATOR",
+  "page_count": 4,
+  "index_root_hash": "28162c3470c3288c693cb6ceb85223cb6d748834af57075bca42ace0ece9daff",
+  "generated_at": "2026-04-09T20:03:19Z",
+  "manifest_hash": "ea2e4f183c90a581a9c2b2f079b87dd64814a0fa702fdee97e530e24c3e30f43"
+}
