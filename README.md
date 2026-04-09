@@ -5,6 +5,10 @@ last-reviewed: 2026-03-09
 owner: neil@phatfella.com
 ---
 
+[![CI](https://github.com/Phatfella/AIEP-VALIDATOR/actions/workflows/ci.yml/badge.svg)](https://github.com/Phatfella/AIEP-VALIDATOR/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-Proprietary-red)](LICENSE)
+[![Release](https://img.shields.io/github/v/tag/Phatfella/AIEP-VALIDATOR?label=release)](https://github.com/Phatfella/AIEP-VALIDATOR/releases)
+
 # Validator Module
 
 The validator module provides: Protocol compliance validation — verifies all AIEP protocol rules are satisfied
