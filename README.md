@@ -32,3 +32,5 @@ P01R
 ## Status
 
 `pre-stable` — v0.x series, breaking changes expected
+
+> Governed by [AIEP Flexibility Contract](https://github.com/Phatfella/AIEP-GENOME-SDK/blob/main/FLEXIBILITY_CONTRACT.md) v1.0.0
