@@ -46,7 +46,7 @@ A validator implementation is compliant when:
 
 ## Patent Coverage
 
-P01R
+P01R (Core Protocol)
 
 ## Classification Note
 

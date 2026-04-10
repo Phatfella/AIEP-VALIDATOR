@@ -19,7 +19,7 @@ The validator module is a stateless computation layer. It accepts a reasoning co
 |                                                  |
 |  +--------------+   +------------------------+  |
 |  | Input        |   | Core Engine            |  |
-|  | Validator    |-->| (P01R...) |  |
+|  | Validator    |-->| (P01R (Core Protocol)...) |  |
 |  +--------------+   +----------+-------------+  |
 |                                |                 |
 |  +-----------------------------v-------------+  |
@@ -48,7 +48,7 @@ The validator module is a stateless computation layer. It accepts a reasoning co
 ## Dependencies
 
 - Shared: `evidence-chain`, `signing-primitives`, `audit-emit`
-- Patent interface: P01R
+- Patent interface: P01R (Core Protocol)
 
 ## Design Constraints
 

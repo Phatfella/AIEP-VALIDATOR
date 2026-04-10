@@ -27,7 +27,7 @@ None. All AIEP core protocol modules have zero external runtime dependencies. Th
 
 | Patent | Claims Used | Version Locked |
 |--------|-------------|----------------|
-| P01R | Core interface | Yes — breaking changes forbidden |
+| P01R (Core Protocol) | Core interface | Yes — breaking changes forbidden |
 
 ## Dependency Policy
 

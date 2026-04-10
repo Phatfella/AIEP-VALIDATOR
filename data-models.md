@@ -56,4 +56,4 @@ interface ValidatorResult {
 
 ## Patent Reference
 
-P01R
+P01R (Core Protocol)

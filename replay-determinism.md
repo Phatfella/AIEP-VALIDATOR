@@ -57,4 +57,4 @@ Replay across protocol versions is not supported. Replaying a v1.0.0 context und
 
 ## Patent Reference
 
-P01R
+P01R (Core Protocol)

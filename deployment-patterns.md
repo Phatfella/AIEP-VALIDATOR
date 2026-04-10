@@ -58,4 +58,4 @@ The validator-only interface of the validator module can be deployed standalone 
 
 ## Patent Reference
 
-P01R
+P01R (Core Protocol)

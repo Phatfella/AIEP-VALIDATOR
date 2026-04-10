@@ -61,4 +61,4 @@ AUDITED (terminal state)
 
 ## Patent Reference
 
-P01R
+P01R (Core Protocol)

@@ -27,7 +27,7 @@ The validator module provides: Protocol compliance validation — verifies all A
 
 ## Patent References
 
-P01R
+P01R (Core Protocol)
 
 ## Status
 

@@ -60,4 +60,4 @@ If an audit gap is detected:
 
 ## Patent Reference
 
-P01R
+P01R (Core Protocol)

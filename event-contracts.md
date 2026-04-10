@@ -63,4 +63,4 @@ Triggers key refresh — subsequent signatures use the new key.
 
 ## Patent Reference
 
-P01R
+P01R (Core Protocol)

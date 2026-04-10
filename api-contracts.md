@@ -50,4 +50,4 @@ This contract is at `v1.0.0`. Breaking changes require a MAJOR bump and a migrat
 
 ## Patent Reference
 
-P01R
+P01R (Core Protocol)

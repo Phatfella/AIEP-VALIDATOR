@@ -15,7 +15,7 @@ This module is classified `private-restricted`. All files within this directory 
 
 The validator module contains:
 - Implementation details covered by the Piea runtime trade secret
-- Protocol interfaces covered by patent applications: P01R
+- Protocol interfaces covered by patent applications: P01R (Core Protocol)
 - Internal architectural decisions not for public disclosure
 
 ## What May Be Promoted
@@ -31,7 +31,7 @@ The following files MUST REMAIN `private-restricted` indefinitely:
 
 ## Patent References
 
-P01R
+P01R (Core Protocol)
 
 ## Review History
 
